@@ -70,7 +70,7 @@ def generate_paths():
     """
     paths = []
 
-    # 1) Lines with multiple lengths
+    #1) Lines with multiple lengths
     for L in [10, 20, 30]:
         def make_line(ll=L):
             return long_line(T=1500, length=ll)
@@ -85,6 +85,7 @@ def generate_paths():
     # 3) Figure-8 with multiple (a,b) combos
     #    e.g. (8,3), (10,4), (12,6)
     for (aa, bb) in [(8,3), (10,4), (12,6)]:
+    #for (aa, bb) in [(8,3)]:
         def make_fig8(A=aa, B=bb):
             return vertical_fig8(T=1500, a=A, b=B)
         paths.append((f"Fig8 a={aa},b={bb}", make_fig8))

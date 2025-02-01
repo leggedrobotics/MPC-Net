@@ -40,7 +40,7 @@ def main():
     model.summary()
 
     # build a path
-    path = vertical_fig8(T=2000, a=8, b=3)
+    path = vertical_fig8(T=1500, a=10, b=4)
 
     # unicycle
     dynamics = UnicycleDynamics(dt=0.01)
@@ -50,7 +50,7 @@ def main():
         model=model,
         path=path,
         dynamics=dynamics,
-        coverage_threshold=0.95,
+        coverage_threshold=1.9,
         offtrack_dist=2.0
     )
 
